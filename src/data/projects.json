@@ -3,6 +3,33 @@
   "subtitle": "Selected work spanning mobile, backend, and product delivery",
   "items": [
     {
+      "id": "eaglefly-holidays",
+      "name": "Eagle Fly Holidays",
+      "overview": "Marketing website and admin CRM for Eaglefly Tours & Travels — air, bus and train tickets, Gulf visas, passport services, hotels, and tour packages, with booking and payment tracking for the desk team.",
+      "technologies": ["Next.js", "React", "TypeScript", "Tailwind CSS", "Prisma", "PostgreSQL", "Supabase", "Cloudflare Workers", "Zod"],
+      "responsibilities": [
+        "Designed and built the public marketing site and admin CRM end to end for bookings, payments, and desk operations.",
+        "Modelled transactions covering customer, service, PNR, sector, quoted/net/received amounts, profit, dues, suppliers, and staff attribution.",
+        "Built dashboard and reports for daily, weekly, monthly, and financial-year (Apr–Mar) profit and outstanding dues.",
+        "Deployed production on Cloudflare Workers via OpenNext with PostgreSQL on Supabase."
+      ],
+      "challenges": [
+        "Fitting a travel-desk workflow — partial payments, cancellations, supplier nets, and care-of tracking — into one transaction model.",
+        "Keeping the public enquiry site simple while giving staff a full CRM for profit and dues reporting."
+      ],
+      "features": [
+        "Tickets, visas, hotels & tour packages",
+        "Admin CRM & transaction ledger",
+        "Profit & outstanding dues dashboard",
+        "Daily / weekly / monthly / FY reports",
+        "Supplier & staff attribution",
+        "Enquiry CTAs (call / WhatsApp)"
+      ],
+      "github": "https://github.com/salsalvm/eaglefly",
+      "liveDemo": "https://eagleflyholidays.com/",
+      "liveDemoLabel": "Website"
+    },
+    {
       "id": "office-gossip",
       "name": "Office Gossip",
       "overview": "An anonymous workplace community platform for employees of verified companies — anonymous posting, trending feeds, member directories, and push notifications. Designed and shipped end to end as a solo developer, spanning cross-platform Flutter apps, member and admin web portals, and a secure REST API with automated cloud deployments.",
