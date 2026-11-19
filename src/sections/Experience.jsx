@@ -14,9 +14,11 @@ export default function Experience() {
               key={item.id}
               index={index}
               title={item.role}
-              subtitle={`${item.company} · ${item.companyType}`}
+              subtitle={[item.company, item.companyType, item.employmentType]
+                .filter(Boolean)
+                .join(' · ')}
               meta={item.location}
-              period={`${item.startDate} – ${item.endDate}`}
+              period={`${item.startDate} – ${item.current ? 'Present' : item.endDate}`}
               body={
                 <ul className="mt-5 space-y-3 text-sm leading-relaxed text-muted md:text-base">
                   {item.responsibilities.map((responsibility) => (

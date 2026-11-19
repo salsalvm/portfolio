@@ -3,6 +3,22 @@
   "subtitle": "Impact across production systems and teams",
   "items": [
     {
+      "id": "rapport-india",
+      "role": "Full Stack Developer",
+      "company": "Rapport Trackntraces Private Limited (Rapport India)",
+      "companyType": "Track & trace and multi-vertical tech group",
+      "employmentType": "Part-time",
+      "location": "Hybrid · Kottayam, Kerala",
+      "startDate": "Nov 2026",
+      "endDate": "Present",
+      "current": true,
+      "responsibilities": [
+        "Maintain and take over running products across the Rapport Group — Trackntraces IVMS, Rapport Portal, Rapport Campus, Questie, WAIN, and related mobile apps and websites.",
+        "Handle deployments, backups, monitoring, and security for group servers, and resolve client-reported issues with the support and development team.",
+        "Contribute to new verticals and product development once handovers settle, documenting work and following release procedures."
+      ]
+    },
+    {
       "id": "real11",
       "role": "Flutter Developer",
       "company": "Real11 Fantasy Sports LLP",

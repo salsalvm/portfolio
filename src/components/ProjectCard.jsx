@@ -1,10 +1,15 @@
 import { motion } from 'framer-motion'
 import { FaGithub } from 'react-icons/fa6'
-import { FiExternalLink, FiSmartphone, FiActivity, FiClipboard, FiLayers, FiFileText } from 'react-icons/fi'
+import { FiExternalLink, FiSmartphone, FiActivity, FiClipboard, FiLayers, FiFileText, FiMap } from 'react-icons/fi'
 import GlassCard from './GlassCard'
 import Button from './Button'
 
 const projectMeta = {
+  'eaglefly-holidays': {
+    icon: FiMap,
+    accent: 'from-teal-400/20 via-accent/10 to-transparent',
+    tag: 'Travel · CRM · Web',
+  },
   'office-gossip': {
     icon: FiLayers,
     accent: 'from-emerald-400/20 via-accent/10 to-transparent',
