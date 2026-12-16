@@ -4,6 +4,7 @@
   "items": [
     {
       "id": "rapport-india",
+      "hidden": true,
       "role": "Full Stack Developer",
       "company": "Rapport Trackntraces Private Limited (Rapport India)",
       "companyType": "Track & trace and multi-vertical tech group",
@@ -16,6 +17,26 @@
         "Maintain and take over running products across the Rapport Group — Trackntraces IVMS, Rapport Portal, Rapport Campus, Questie, WAIN, and related mobile apps and websites.",
         "Handle deployments, backups, monitoring, and security for group servers, and resolve client-reported issues with the support and development team.",
         "Contribute to new verticals and product development once handovers settle, documenting work and following release procedures."
+      ]
+    },
+    {
+      "id": "the-super-test",
+      "role": "SDE-2 · Mobile Engineer",
+      "company": "The Super Test",
+      "companyType": "Government exam preparation platform",
+      "employmentType": "Contract (1 year)",
+      "startDate": "Mar 2026",
+      "endDate": "Present",
+      "current": true,
+      "responsibilities": [
+        "Develop and maintain The Super Test mobile app for Android and iOS, live on Google Play (10K+ downloads) and the App Store.",
+        "Build exam-practice flows in Flutter with Clean Architecture and BLoC, covering full-length mock tests, scheduled live tests, and previous-year papers for UPSC, BPSC, and State PCS aspirants.",
+        "Work on post-test review with scores, ranks, and detailed solutions in English and Hindi, along with in-app test series purchases and printed book orders."
+      ],
+      "links": [
+        { "label": "Website", "url": "https://thesupertest.com/" },
+        { "label": "Play Store", "url": "https://play.google.com/store/apps/details?id=com.tcbvkv.nxlilh" },
+        { "label": "App Store", "url": "https://apps.apple.com/in/app/the-super-test/id6825273432" }
       ]
     },
     {
